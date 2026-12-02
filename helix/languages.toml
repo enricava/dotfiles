@@ -1,35 +1,35 @@
 [[language]]
 name = "c"
 formatter = { command = "clang-format"}
-language-servers = ["clangd", "harper-ls"]
+language-servers = ["clangd"]
 auto-format = true
 
 [[language]]
 name = "cpp"
 formatter = { command = "clang-format"}
-language-servers = ["clangd", "harper-ls"]
+language-servers = ["clangd"]
 
 [[language]]
 name ="html"
 roots = ["angular.json"]
-language-servers = ["angular-ls", "vscode-html-language-server", "harper-ls"]
+language-servers = ["angular-ls", "vscode-html-language-server"]
 auto-format = false
 
 [[language]]
 name = "rust"
 auto-format = true
-language-servers = ["rust-analyzer", "harper-ls"]
+language-servers = ["rust-analyzer"]
 
 [[language]]
 name = "typescript"
 formatter = { command = 'prettier', args = ["--parser", "typescript"] }
 auto-format = true
 roots = ["tsconfig.json"]
-language-servers = ["typescript-language-server", "angular-ls", "harper-ls"]
+language-servers = ["typescript-language-server", "angular-ls"]
 
 [[language]]
 name = "typst"
-language-servers = ["tinymist", "harper-ls"]
+language-servers = ["tinymist"]
 
 [language-server.angular-ls]
 command = "ngserver"
@@ -41,10 +41,6 @@ args = [
   "/Users/toide/.local/share/nvm/v22.11.0/lib/node_modules" # npm -g root
 ]
 file-types = ["ts", "typescript", "html"]
-
-[language-server.harper-ls]
-command = "harper-ls"
-args = ["--stdio"]
 
 [language-server.tinymist]
 command = "tinymist"
