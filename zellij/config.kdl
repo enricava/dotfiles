@@ -552,3 +552,5 @@ default_mode "locked"
 web_client {
     font "monospace"
 }
+
+scroll_mode_sync false
